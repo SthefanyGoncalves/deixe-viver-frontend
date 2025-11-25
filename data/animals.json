@@ -1,0 +1,45 @@
+[
+  {
+    "name": "Luna",
+    "age": "2 anos",
+    "temperament": "Dócil e tranquila",
+    "status": "Disponível",
+    "image": "https://placekitten.com/400/300"
+  },
+  {
+    "name": "Thor",
+    "age": "1 ano",
+    "temperament": "Brincalhão e carinhoso",
+    "status": "Lar Temporário",
+    "image": "https://placedog.net/400/300"
+  },
+  {
+    "name": "Mel",
+    "age": "3 anos",
+    "temperament": "Protetora e muito amável",
+    "status": "Disponível",
+    "image": "https://placekitten.com/401/300"
+  },
+  {
+    "name": "Ravi",
+    "age": "8 meses",
+    "temperament": "Curioso e ativo",
+    "status": "Disponível",
+    "image": "https://placedog.net/401/300"
+  },
+  {
+    "name": "Amora",
+    "age": "4 anos",
+    "temperament": "Calma e obediente",
+    "status": "Lar Temporário",
+    "image": "https://placekitten.com/402/300"
+  },
+  {
+    "name": "Zeus",
+    "age": "1 ano e meio",
+    "temperament": "Energético e esperto",
+    "status": "Disponível",
+    "image": "https://placedog.net/402/300"
+  }
+]
+
